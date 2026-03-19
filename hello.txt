@@ -3,3 +3,4 @@ This is the basic text file
 Feature 1 + Bug 1 Fix
 Feature 2
 Feature 3
+Bug 2 fix
